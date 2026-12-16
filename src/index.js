@@ -4,7 +4,6 @@ const task = {
   description: "Implement user login functionality",
   status: "todo",
   priority: "high",
-  isCompleted: false,
   assignee: "Stanislav",
   estimatedHours: 4,
   createdAt: new Date(),
@@ -20,3 +19,9 @@ task.estimatedHours = 6;
 task.updatedAt = new Date();
 
 console.log(task);
+
+task.status = "completed";
+
+const isCompleted = task.status === "completed";
+
+console.log(isCompleted);

@@ -15,7 +15,7 @@ console.log(task);
 console.log(task.title);
 console.log(task["priority"]);
 
-task.status = "in progress";
+task.status = "in-progress";
 task.estimatedHours = 6;
 task.updatedAt = new Date();
 

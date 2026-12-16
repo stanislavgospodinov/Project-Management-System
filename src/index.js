@@ -22,6 +22,16 @@ console.log(task);
 
 task.status = "completed";
 
-const isCompleted = task.status === "completed";
+function checkIsCompleted() {
+  const isCompleted = task.status === "completed";
+  return isCompleted;
+}
 
-console.log(isCompleted);
+task.status = "todo";
+console.log(checkIsCompleted());
+
+task.status = "in-progress";
+console.log(checkIsCompleted());
+
+task.status = "completed";
+console.log(checkIsCompleted());
